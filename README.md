@@ -1,4 +1,4 @@
-# wavix-com
+# Wavix
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,164 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-wavix-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://wavix.com/
+Wavix provides a global communications platform offering APIs for voice, SMS, MMS, RCS, SIP trunking, DID numbers, and AI-driven call analytics. Enterprises can integrate messaging, voice calls, number provisioning, and campaign building into their applications, leveraging scalable, carrier‑grade infrastructure and detailed reporting.
+
+**Areas:** Communications · Voice · Messaging · APIs · Phone Numbers · Two‑Factor Authentication · Call Recording
+
+## Wavix on APIs.io
+
+Everything profiled for Wavix is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/wavix-com/](https://apis.io/providers/wavix-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (23)
+
+- [Wavix 10 DLC API](https://apis.io/apis/wavix-com/wavix-com-10dlc-api/) — 10DLC Campaigns and Brands
+- [Wavix API Keys API](https://apis.io/apis/wavix-com/wavix-com-api-keys-api/) — API key management
+- [Wavix Billing API](https://apis.io/apis/wavix-com/wavix-com-billing-api/) — Billing, transactions, and invoices
+- [Wavix Buy API](https://apis.io/apis/wavix-com/wavix-com-buy-api/) — Numbers
+- [Wavix Call control API](https://apis.io/apis/wavix-com/wavix-com-call-control-api/) — Programmable Voice
+- [Wavix Call recording API](https://apis.io/apis/wavix-com/wavix-com-call-recording-api/) — Call recording
+- [Wavix Call streaming API](https://apis.io/apis/wavix-com/wavix-com-call-streaming-api/) — Real-time call audio streaming over WebSocket
+- [Wavix Call webhooks API](https://apis.io/apis/wavix-com/wavix-com-call-webhooks-api/) — Webhook configuration for call events
+- [Wavix Cart API](https://apis.io/apis/wavix-com/wavix-com-cart-api/) — Numbers
+- [Wavix CDRs API](https://apis.io/apis/wavix-com/wavix-com-cdrs-api/) — Call detail records and call history
+- [Wavix Link shortener API](https://apis.io/apis/wavix-com/wavix-com-link-shortener-api/) — Short link and click metrics
+- [Wavix My numbers API](https://apis.io/apis/wavix-com/wavix-com-my-numbers-api/) — Numbers
+- [Wavix Number validator API](https://apis.io/apis/wavix-com/wavix-com-number-validator-api/) — The Number validator API from Wavix, for number validator.
+- [Wavix Profile API](https://apis.io/apis/wavix-com/wavix-com-profile-api/) — Account profile and customer information
+- [Wavix SIP trunks API](https://apis.io/apis/wavix-com/wavix-com-sip-trunks-api/) — SIP trunks
+- [Wavix SMS and MMS API](https://apis.io/apis/wavix-com/wavix-com-sms-and-mms-api/) — Messaging
+- [Wavix Speech Analytics API](https://apis.io/apis/wavix-com/wavix-com-speech-analytics-api/) — Call transcription and speech analytics
+- [Wavix Voice campaigns API](https://apis.io/apis/wavix-com/wavix-com-voice-campaigns-api/) — Outbound voice campaigns
+- [Wavix Wavix Embeddable API](https://apis.io/apis/wavix-com/wavix-com-wavix-embeddable-api/) — WebRTC embeddable widget
+- [Wavix WhatsApp webhook payloads API](https://apis.io/apis/wavix-com/wavix-com-whatsapp-webhook-payloads-api/) — Message, template, sender, and marketing preference events Wavix posts to your WhatsApp webhooks
+- [Wavix 2 FA API](https://apis.io/apis/wavix-com/wavix-com-2-fa-api/) — Two-factor authentication
+- [Wavix Subaccounts API](https://apis.io/apis/wavix-com/wavix-com-subaccounts-api/) — Sub-account management
+- [Wavix Whats App API](https://apis.io/apis/wavix-com/wavix-com-whats-app-api/) — WhatsApp senders, templates, messages, webhooks, and events
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Wavix Com Webhooks](https://apis.io/asyncapis/wavix-com/wavix-com-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Wavix Agentic Access](https://apis.io/agentic-access/wavix-com/wavix-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [SIPTrunkCreateRequest](https://apis.io/schemas/wavix-com/wavix-com-siptrunk-create-request/)
+- [SIPTrunkUpdateRequest](https://apis.io/schemas/wavix-com/wavix-com-siptrunk-update-request/)
+- [TenDLCBrandCreateRequest](https://apis.io/schemas/wavix-com/wavix-com-ten-dlcbrand-create-request/)
+- [TenDLCCampaign](https://apis.io/schemas/wavix-com/wavix-com-ten-dlccampaign/)
+- [TenDLCCampaignCreateRequest](https://apis.io/schemas/wavix-com/wavix-com-ten-dlccampaign-create-request/)
+- [TenDLCCampaignUpdateRequest](https://apis.io/schemas/wavix-com/wavix-com-ten-dlccampaign-update-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Wavix Com Context](https://apis.io/jsonld/wavix-com/wavix-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Wavix API Rules](https://apis.io/rules/wavix-com/wavix-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Wavix Authentication](https://apis.io/security/wavix-com/wavix-com-authentication/)
+- [Wavix Domain Security](https://apis.io/security/wavix-com/wavix-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Wavix Plans Pricing](https://apis.io/plans/wavix-com/wavix-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://wavix.com/)
+- [Documentation](https://docs.wavix.com/)
+- [Getting started](https://docs.wavix.com/getting-started/create-account)
+- [API reference](https://docs.wavix.com/api-reference/getting-started)
+- [Pricing](https://wavix.com/pricing)
+- [Changelog](https://docs.wavix.com/release-notes)
+- [Blog](https://wavix.com/blog)
+- [Terms of service](https://wavix.com/terms-and-conditions)
+- [Privacy policy](https://wavix.com/privacy-and-security)
+- [GitHub](https://github.com/Wavix)
+- [Status](https://status.wavix.com)
+
+## API Evangelist rating
+
+**Kin Score 63.1** — strong · rubric 0.30.0 · scored 2026-11-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 75.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 40.5 |
+| Developer ergonomics | 49.3 |
+| Access clarity | 59.1 |
+
+**Agent readiness 70.5** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | verified |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | signal |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/wavix-com/](https://apis.io/providers/wavix-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Wavix: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/wavix-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
